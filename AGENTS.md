@@ -15,6 +15,8 @@ kendin seç. Yalnızca kılavuzun "kullanıcıya sor" dediği yerlerde ya da kon
 - "35 yaşında İstanbullu bir fitness influencer yarat, spor salonunda 3 foto ve Instagram metni üret"
 - "Etsy için kedi temalı duvar posteri tasarla"
 
+**Kullanıcı kural seti:** kullanıcı kendi çektiği videoyu kurgulatmak isterse (altyazı, kesim, ses efekti, kapak) önce `docs/KULLANICI-KURAL-SETI.md` dosyasını oku ve oradaki kurallara uy (storyboard onayı, AI slop yasağı, whoosh yok vb.).
+
 ## 0. Kurulum (bir kez)
 
 ```bash
